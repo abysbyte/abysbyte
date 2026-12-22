@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=abysbyte&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F156448228%3Fu%3Db56e3b355c8bc63a4af641b85b790faea7310ba6%26v%3D4&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-graph?username=abysbyte&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F156448228%3Fu%3Db56e3b355c8bc63a4af641b85b790faea7310ba6%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Vishal Thakur's projects" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=abysbyte&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F156448228%3Fu%3Df9e0cd66d4e4d00b29b5e9b5761c4edc5543705c%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=abysbyte&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F156448228%3Fu%3Df9e0cd66d4e4d00b29b5e9b5761c4edc5543705c%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Vishal Thakur's projects" />
 </picture>
 
 <picture>
@@ -25,4 +25,4 @@
   <img src="https://www.gitskins.com/api/section/atlas-log?username=abysbyte&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
 
-<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>[ascii-portrait (1).webm](https://github.com/user-attachments/assets/79bcea02-3079-4a87-955c-26b900c104a6)
+<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
