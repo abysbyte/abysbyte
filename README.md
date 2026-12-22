@@ -1,54 +1,28 @@
-# 💫 About Me:
-I am a Software Developer with a strong foundation in Full-Stack Development, System Design, and Machine Learning. My focus lies in building scalable, efficient, and user-centric applications while continuously pushing the boundaries of web technologies and interactive design.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=abysbyte&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F156448228%3Fu%3Db56e3b355c8bc63a4af641b85b790faea7310ba6%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=abysbyte&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F156448228%3Fu%3Db56e3b355c8bc63a4af641b85b790faea7310ba6%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Vishal Thakur's projects" />
+</picture>
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=abysbyte&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=abysbyte&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
+</picture>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/evyvishal) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abyssbyte)
+<a href="https://github.com/abysbyte">GitHub</a>
 
-# 💻 Tech Stack:
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=abysbyte&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=abysbyte&mode=dark&v=2026-11-11" width="100%" alt="About Vishal Thakur: Developer &amp;amp; Designer || Web • Cloud" />
+</picture>
 
-### Frontend & UI
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next.js](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Three.js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+### Up close
 
-### Languages
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+<a href="https://github.com/abysbyte/ecommerce"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=abysbyte&i=0&r=ecommerce&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=abysbyte&i=0&r=ecommerce&mode=dark&v=2026-11-11" width="49%" alt="ecommerce: " /></picture></a> <a href="https://github.com/abysbyte/lcoal-rag-powered-restaurant-analysis"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=abysbyte&i=1&r=lcoal-rag-powered-restaurant-analysis&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=abysbyte&i=1&r=lcoal-rag-powered-restaurant-analysis&mode=dark&v=2026-11-11" width="49%" alt="lcoal-rag-powered-restaurant-analysis: " /></picture></a>
+<a href="https://github.com/abysbyte/Portfolio-Backend"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=abysbyte&i=2&r=Portfolio-Backend&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=abysbyte&i=2&r=Portfolio-Backend&mode=dark&v=2026-11-11" width="49%" alt="Portfolio-Backend: Project backend" /></picture></a> <a href="https://github.com/abysbyte/OnePiece"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=abysbyte&i=3&r=OnePiece&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=abysbyte&i=3&r=OnePiece&mode=dark&v=2026-11-11" width="49%" alt="OnePiece: in this repo we create a css design with infinity images loop" /></picture></a>
 
-### Backend & Databases
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-%23025E8C.svg?style=for-the-badge&logo=amazon-dynamodb&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=abysbyte&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=abysbyte&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-### Animation & Graphics
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white) ![WebGL](https://img.shields.io/badge/WebGL-FF6B35?style=for-the-badge&logo=webgl) ![Canvas API](https://img.shields.io/badge/Canvas_API-FFD700?style=for-the-badge)
-
-### Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222?style=for-the-badge&logo=github-pages&logoColor=white)
-
-### Tools & Platforms
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
-# 🚀 Live Projects (Deployed on Vercel)
-
-Explore my interactive projects and showcases:
-
-| Project | Description | Live Link |
-|---------|-------------|-----------|
-| **Finance Dashboard** | A stunning personal finance dashboard with GSAP animations, real-time data visualizations, and role-based access | [🔗 View Live](https://thwyzi-finance.vercel.app/) |
-| **Interactive Landing Page** | GPU-accelerated fluid simulation with Three.js and WebGL shaders - move your mouse to paint | [🔗 View Live](https://landing-page-with-shader.vercel.app/) |
-| **Minimal Portfolio** | Modern responsive portfolio with smooth animations, video backgrounds, and dynamic interactions | [🔗 View Live](https://vishalthakur-eight-coral.vercel.app/) |
-
----
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=abysbyte&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=abysbyte&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=abysbyte&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=abysbyte&limit=5&theme=shadow_blue&combine_all_yearly_contributions=true)
-
----
-[![](https://visitcount.itsvg.in/api?id=abysbyte&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>[ascii-portrait (1).webm](https://github.com/user-attachments/assets/79bcea02-3079-4a87-955c-26b900c104a6)
